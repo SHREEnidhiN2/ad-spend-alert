@@ -1,0 +1,6 @@
+[
+  {"date": "2026-12-09", "campaign_name": "A", "daily_budget": 1000, "spend": 1300, "leads": 5},
+  {"date": "2026-12-09", "campaign_name": "B", "daily_budget": 1000, "spend": 700, "leads": 0},
+  {"date": "2026-12-09", "campaign_name": "C", "daily_budget": 1000, "spend": 300, "leads": 1},
+  {"date": "2026-12-09", "campaign_name": "D", "daily_budget": 1000, "spend": 900, "leads": 6}
+]
